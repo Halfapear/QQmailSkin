@@ -21,11 +21,15 @@
 ## 安装
 
 1. 先装浏览器扩展 [Tampermonkey](https://www.tampermonkey.net/)（Edge / Chrome / Firefox 都支持）
-2. 装好后点击这个文件，Tampermonkey 会弹出安装页：
-   - [qq-outlook-skin.user.js](./qq-outlook-skin.user.js)
+2. 装好后点下面任意一条，Tampermonkey 会弹出安装页：
+   - **Greasy Fork（推荐）**：<https://greasyfork.org/zh-CN/scripts/607636>
+   - **jsDelivr 直链（国内快）**：<https://cdn.jsdelivr.net/gh/Halfapear/QQmailSkin@main/qq-outlook-skin.user.js>
+   - 仓库内文件：[qq-outlook-skin.user.js](./qq-outlook-skin.user.js)
 3. 点「安装」即可
 
 也可以复制脚本内容，在 Tampermonkey 管理面板里「添加新脚本」粘贴进去。
+
+> 更新地址已指向 jsDelivr（`@updateURL` / `@downloadURL`），国内也能自动更新；Greasy Fork 站点在国内需要代理才能打开。
 
 ## 使用
 

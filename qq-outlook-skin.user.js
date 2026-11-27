@@ -1,8 +1,14 @@
 // ==UserScript==
 // @name         QQ邮箱 / Outlook 网页版皮肤（壁纸·毛玻璃）
-// @namespace    local.dsh.mailskin
-// @version      5.2
-// @description  壁纸铺底 + 玻璃面板的邮箱皮肤（参考 dsh-skin-center 的 hero/veil/card-alpha 模型）：8 张红紫壁纸、可上传、可调遮罩与模糊，右下角 🎨 打开面板。
+// @namespace    https://github.com/Halfapear/QQmailSkin
+// @version      5.2.2
+// @description  给 QQ 邮箱和 Outlook 网页版换壁纸背景 + 毛玻璃卡片：内置 12 张壁纸、可上传、遮罩/不透明度/模糊三档实时可调，右下角 🎨 打开面板。
+// @author       Halfapear
+// @license      MIT
+// @homepageURL  https://github.com/Halfapear/QQmailSkin
+// @supportURL   https://github.com/Halfapear/QQmailSkin/issues
+// @updateURL    https://cdn.jsdelivr.net/gh/Halfapear/QQmailSkin@main/qq-outlook-skin.user.js
+// @downloadURL  https://cdn.jsdelivr.net/gh/Halfapear/QQmailSkin@main/qq-outlook-skin.user.js
 // @match        https://wx.mail.qq.com/*
 // @match        https://mail.qq.com/*
 // @match        https://outlook.live.com/*
